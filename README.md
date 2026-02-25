@@ -1,0 +1,2 @@
+# salamah
+untuk mendapatkan wang
